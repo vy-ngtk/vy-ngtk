@@ -1,24 +1,24 @@
 ## Hi, I'm Vy 👋
 
-**Analytics engineer** · BigQuery · dbt / Dataform · LookML · Manchester, UK
+**Analytics Engineering and BI** · BigQuery · dbt / Dataform · LookML · Manchester, UK
 
-I build the data models and semantic layers that commercial teams report from. I have four years in e-commerce and subscription analytics, so I care about where the numbers come from as much as what they say: pricing, promotions, churn and customer value.
+I build the data models and semantic layers that commercial teams report from. Before that I spent four years in e-commerce and subscription analytics, so I know what the numbers are used for: pricing, promotions, churn and customer value.
 
 ### 🔧 What I work with
 
-**Modelling & transformation:** SQL · dbt · GCP Dataform · dimensional modelling (Kimball)
-**Warehouse:** BigQuery · SQL Server · PostgreSQL
-**Semantic layer & BI:** Looker (LookML) · Tableau
-**Engineering:** Git · GitHub Actions (CI) · data testing
-**Analysis:** Python (pandas, scikit-learn) · R
+- **Modelling:** SQL, dbt, GCP Dataform, dimensional modelling (Kimball)
+- **Warehouses:** BigQuery, SQL Server, PostgreSQL
+- **Semantic layer and BI:** Looker (LookML), Tableau
+- **Engineering:** Git, GitHub Actions, data testing
+- **Analysis:** Python (pandas, scikit-learn), R
 
 ### 📂 Featured work
 
-**🏗 [thelook-analytics](https://github.com/vy-ngtk/thelook-analytics)**: dbt + BigQuery project modelling an e-commerce business end to end. Staging → core → pricing marts, an incremental fact table, an SCD2 snapshot, 29 tests and CI on every pull request.
+**🏗 [thelook-analytics](https://github.com/vy-ngtk/thelook-analytics):** a dbt and BigQuery project that models an online shop from raw orders to pricing marts. It has an incremental fact table, a history-tracking snapshot, 29 tests and CI on every pull request.
 
-**🔄 Tableau → Looker migration** *(case study, work project)*: Designed a domain-level LookML architecture across three models (commercial, customers, operations) to replace ~300 Tableau reports. Covers the gap analysis, deciding which transformations stay in Dataform vs LookML, and rollout to users.
+**🔄 Tableau to Looker migration** *(work project)*: I designed the LookML structure, four models for commercial, marketing, customer and operations data, to replace 300+ Tableau dashboards. I ran the gap analysis, decided which logic stays in Dataform and which goes in LookML, and planned the rollout.
 
-**🚗 [revenue-london-congestion](https://github.com/vy-ngtk/revenue-london-congestion)**: Revenue and pricing optimisation for a two-tier congestion charge, trading off revenue against emissions under a funding constraint.
+**🚗 [revenue-london-congestion](https://github.com/vy-ngtk/revenue-london-congestion):** a pricing model for a two-tier congestion charge that balances revenue against emissions within a funding target.
 
 <details>
 <summary><b>Earlier work: MSc Business Analytics projects</b></summary>
