@@ -4,6 +4,8 @@
 
 I build the data models and semantic layers that commercial teams report from. Before that I spent four years in e-commerce and subscription analytics, so I know what the numbers are used for: pricing, promotions, churn and customer value.
 
+<img src="https://media.giphy.com/media/fzyOvQ7jJplVHhz895/giphy.gif" align="right" width="250" alt="" />
+
 ### 🔧 What I work with
 
 - **Modelling:** SQL, dbt, GCP Dataform, dimensional modelling (Kimball)
