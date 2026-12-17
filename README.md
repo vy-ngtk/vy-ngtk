@@ -1,40 +1,43 @@
-## Hello, I'm Vy Nguyen! <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="25">
+## Hi, I'm Vy 👋
 
-<h3> 👩‍💻 About Me </h3> 
+**Analytics engineer** · BigQuery · dbt / Dataform · LookML · Manchester, UK
 
-- 📊 &nbsp; Lead analytics and core reporting: data models, dashboards and the metrics teams report from.
-- 🛒 &nbsp; Four years in e-commerce and subscription analytics: pricing, promotions, churn and customer value.
-- 📚 &nbsp; MSc Business Analytics, Bayes Business School.
-- 🎓 &nbsp; MSc Marketing, Durham University.
-- 🔭 &nbsp; Portfolio: [vy-ngtk.github.io](https://vy-ngtk.github.io/)
+I build the data models and semantic layers that commercial teams report from. I have four years in e-commerce and subscription analytics, so I care about where the numbers come from as much as what they say: pricing, promotions, churn and customer value.
 
-<h3> 🌍 Away From Data </h3>
+### 🔧 What I work with
 
-- ✈️ &nbsp; Love travelling and taking photos along the way.
-- 🎨 &nbsp; Films, music and the gym.
+**Modelling & transformation:** SQL · dbt · GCP Dataform · dimensional modelling (Kimball)
+**Warehouse:** BigQuery · SQL Server · PostgreSQL
+**Semantic layer & BI:** Looker (LookML) · Tableau
+**Engineering:** Git · GitHub Actions (CI) · data testing
+**Analysis:** Python (pandas, scikit-learn) · R
 
-<img src="https://media.giphy.com/media/fzyOvQ7jJplVHhz895/giphy.gif" align="right" width="250" /></a>
+### 📂 Featured work
 
-<h3> 🛠 Tech Stack</h3> 
+**🏗 [thelook-analytics](https://github.com/vy-ngtk/thelook-analytics)**: dbt + BigQuery project modelling an e-commerce business end to end. Staging → core → pricing marts, an incremental fact table, an SCD2 snapshot, 29 tests and CI on every pull request.
 
-- 🛢 &nbsp; SQL | BigQuery | SQL Server | PostgreSQL
-- 📈 &nbsp; Looker (LookML) | Tableau
-- 🔧 &nbsp; GCP Dataform (dbt-style) | Git
-- 💻 &nbsp; Python (Pandas, scikit-learn) | R
-- 🖥 &nbsp; Excel (Power Query) | Adobe Photoshop
+**🔄 Tableau → Looker migration** *(case study, work project)*: Designed a domain-level LookML architecture across three models (commercial, customers, operations) to replace ~300 Tableau reports. Covers the gap analysis, deciding which transformations stay in Dataform vs LookML, and rollout to users.
 
-<h3> 📂 Projects</h3> 
+**🚗 [revenue-london-congestion](https://github.com/vy-ngtk/revenue-london-congestion)**: Revenue and pricing optimisation for a two-tier congestion charge, trading off revenue against emissions under a funding constraint.
 
-- 🚗 &nbsp; [revenue-london-congestion](https://github.com/vy-ngtk/revenue-london-congestion): toll pricing strategies for London's congestion zone
-- 🏨 &nbsp; [hotel-bookings](https://github.com/vy-ngtk/hotel-bookings): demand forecasting and cancellation prediction
-- 🛡 &nbsp; [insurance-fraud-deep-learning](https://github.com/vy-ngtk/insurance-fraud-deep-learning): fraud detection with deep learning
-- ⏱ &nbsp; [time-series-rnn-cnn](https://github.com/vy-ngtk/time-series-rnn-cnn): time-series forecasting with RNNs and CNNs
-- 🦠 &nbsp; [dataViz-covid19-uk-firms](https://github.com/vy-ngtk/dataViz-covid19-uk-firms): visualising COVID-19's effect on UK firms
+<details>
+<summary><b>Earlier work: MSc Business Analytics projects</b></summary>
 
-<h3> 🤝🏻 Connect with Me </h3> 
+- 🏨 [hotel-bookings](https://github.com/vy-ngtk/hotel-bookings): demand forecasting and cancellation prediction
+- 🛡 [insurance-fraud-deep-learning](https://github.com/vy-ngtk/insurance-fraud-deep-learning): fraud detection with deep learning
+- ⏱ [time-series-rnn-cnn](https://github.com/vy-ngtk/time-series-rnn-cnn): time-series forecasting with RNNs and CNNs
+- 🦠 [dataViz-covid19-uk-firms](https://github.com/vy-ngtk/dataViz-covid19-uk-firms): visualising COVID-19's effect on UK firms
 
-<p align="left"> 
-&nbsp; <a href="https://www.instagram.com/vy.ngtk/" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/instagram-new.png" width="50" /></a>  
-&nbsp; <a href="https://www.linkedin.com/in/vy-ngtk/" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/linkedin.png" width="50" /></a>
-&nbsp; <a href="mailto:ngtkhanhvy@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.icons8.com/plasticine/100/000000/gmail.png"  width="50" /></a>
-</p>
+</details>
+
+### 🎓 Education
+
+MSc Business Analytics, Bayes Business School · MSc Marketing, Durham University
+
+### 🌍 Away from data
+
+Travelling with a camera, films, music and the gym.
+
+### 🤝 Connect
+
+[LinkedIn](https://www.linkedin.com/in/vy-ngtk) · [Portfolio](https://vy-ngtk.github.io)
