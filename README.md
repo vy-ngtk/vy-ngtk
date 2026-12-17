@@ -2,16 +2,16 @@
 
 <h3> 👩‍💻 About Me </h3> 
 
-- 📊 &nbsp; Lead analytics and core reporting, building the **LookML** semantic layer in Looker.
-- 🛒 &nbsp; Four years in e-commerce analytics: pricing, promotions, margin and customer value.
+- 📊 &nbsp; Lead analytics and core reporting: data models, dashboards and the metrics teams report from.
+- 🛒 &nbsp; Four years in e-commerce and subscription analytics: pricing, promotions, churn and customer value.
 - 📚 &nbsp; MSc Business Analytics, Bayes Business School.
 - 🎓 &nbsp; MSc Marketing, Durham University.
+- 🔭 &nbsp; Portfolio: [vy-ngtk.github.io](https://vy-ngtk.github.io/)
 
 <h3> 🌍 Away From Data </h3>
 
 - ✈️ &nbsp; Love travelling and taking photos along the way.
 - 🎨 &nbsp; Films, music and the gym.
-- 🔭 &nbsp; More at [vy-ngtk.github.io](https://vy-ngtk.github.io/).
 
 <img src="https://media.giphy.com/media/fzyOvQ7jJplVHhz895/giphy.gif" align="right" width="250" /></a>
 
