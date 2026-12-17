@@ -2,12 +2,12 @@
 
 <h3> 👩‍💻 About Me </h3> 
 
-- 📊 &nbsp; Analytics & Reporting in Manchester, building the data foundations teams rely on.
-- 🔭 &nbsp; Leading a company-wide **Tableau-to-Looker** migration and building the **LookML** semantic layer.
-- 🛒 &nbsp; Four years in e-commerce commercial and subscription analytics: pricing, A/B testing, churn and customer value.
-- 📚 &nbsp; MSc Business Analytics at Bayes Business School (City, University of London).
-- 🎓 &nbsp; MSc Marketing at Durham University.
-- 🎨 &nbsp; Enjoy painting, photographing, and designing.
+- 📊 &nbsp; I lead analytics and core reporting, building dbt-style models in Dataform and the **LookML** semantic layer in Looker that teams report from.
+- 🛒 &nbsp; Before that I spent four years in e-commerce analytics, working on pricing, promotions, margin and customer value.
+- 📚 &nbsp; MSc Business Analytics from Bayes Business School (City, University of London).
+- 🎓 &nbsp; MSc Marketing from Durham University.
+- 🎨 &nbsp; Away from data, I love travelling. I also binge dramas and films, listen to music, read, go to the gym, take photos and design things, and sometimes paint.
+- 🔭 &nbsp; See my timeline and travel photos at [vy-ngtk.github.io](https://vy-ngtk.github.io/).
 
 <img src="https://media.giphy.com/media/fzyOvQ7jJplVHhz895/giphy.gif" align="right" width="250" /></a>
 
